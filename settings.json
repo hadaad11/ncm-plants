@@ -1,12 +1,3 @@
 {
- "hidden": [
-  "del",
-  "cust",
-  "ret",
-  "tm",
-  "mat",
-  "hedef",
-  "formul",
-  "mix"
- ]
+ "hidden": []
 }
